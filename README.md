@@ -2,7 +2,7 @@
 
 Full-stack developer and computer science engineer from Egypt. I build small, free web tools that solve one problem well: no signup, no tracking, everything running in your browser.
 
-**[mind-council](https://github.com/mostaaafaomran-ctrl/mind-council)** is my current main project, an AI multi-agent debate system where four agents argue a topic and a judge writes the report. [Live demo](https://MostafaOmran.pythonanywhere.com)
+**[MIND COUNCIL](https://MostafaOmran.pythonanywhere.com)** is my current main project: an AI multi-agent debate system where four agents argue a topic over seven stages and a judge writes the report. The source is private; the live demo is open to try.
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -22,7 +22,7 @@ The six I would look at first.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [mind-council](https://github.com/mostaaafaomran-ctrl/mind-council) ([live](https://MostafaOmran.pythonanywhere.com)) | Four AI agents (analyst, critic, researcher, judge) debate your topic over seven stages, score each argument and hand back a reasoned report. Works with OpenAI, Anthropic, Gemini, Groq and any OpenAI-compatible provider. | Python, FastAPI |
+| [MIND COUNCIL](https://MostafaOmran.pythonanywhere.com) (live demo, private source) | Four AI agents (analyst, critic, researcher, judge) debate your topic over seven stages, score each argument and hand back a reasoned report. Works with OpenAI, Anthropic, Gemini, Groq and any OpenAI-compatible provider. | Python, FastAPI |
 | [quizforge](https://github.com/mostaaafaomran-ctrl/quizforge) ([live](https://mostaaafaomran-ctrl.github.io/quizforge/)) | Turn any PDF into MCQ quizzes and flashcards in seconds. Free, private, no signup. | TypeScript |
 | [harf](https://github.com/mostaaafaomran-ctrl/harf) ([live](https://mostaaafaomran-ctrl.github.io/harf/)) | Zero-dependency Arabic text toolkit: normalize, strip diacritics, convert digits, numbers to words, transliteration and Arabizi. Published on [npm](https://www.npmjs.com/package/harf-arabic). | JavaScript |
 | [ezolve-world](https://github.com/mostaaafaomran-ctrl/ezolve-world) | Full-stack virtual open-world economy platform: explore, collect treasures, trade items and build your own lobby. | Next.js, Express, MongoDB |
@@ -103,4 +103,4 @@ Everything is free, open source and runs in the browser unless it says otherwise
 
 ---
 
-<sub>All projects are MIT licensed. Most of them run entirely in your browser, so nothing you paste ever leaves your device. Found a bug or want a tool that does not exist yet? Open an issue on any repo.</sub>
+<sub>Every public project here is MIT licensed. Most of them run entirely in your browser, so nothing you paste ever leaves your device. Found a bug or want a tool that does not exist yet? Open an issue on any repo.</sub>
