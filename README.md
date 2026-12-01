@@ -22,7 +22,7 @@ The six I would look at first.
 
 | Project | What it does | Stack |
 |---|---|---|
-| [MIND COUNCIL](https://MostafaOmran.pythonanywhere.com) (live demo, private source) | Four AI agents (analyst, critic, researcher, judge) debate your topic over seven stages, score each argument and hand back a reasoned report. Works with OpenAI, Anthropic, Gemini, Groq and any OpenAI-compatible provider. | Python, FastAPI |
+| [MIND COUNCIL](https://MostafaOmran.pythonanywhere.com) (demo) | Four AI agents (analyst, critic, researcher, judge) debate your topic over seven stages, score each argument and hand back a reasoned report. Works with OpenAI, Anthropic, Gemini, Groq and any OpenAI-compatible provider. Source is private. | Python, FastAPI |
 | [quizforge](https://github.com/mostaaafaomran-ctrl/quizforge) ([live](https://mostaaafaomran-ctrl.github.io/quizforge/)) | Turn any PDF into MCQ quizzes and flashcards in seconds. Free, private, no signup. | TypeScript |
 | [harf](https://github.com/mostaaafaomran-ctrl/harf) ([live](https://mostaaafaomran-ctrl.github.io/harf/)) | Zero-dependency Arabic text toolkit: normalize, strip diacritics, convert digits, numbers to words, transliteration and Arabizi. Published on [npm](https://www.npmjs.com/package/harf-arabic). | JavaScript |
 | [ezolve-world](https://github.com/mostaaafaomran-ctrl/ezolve-world) | Full-stack virtual open-world economy platform: explore, collect treasures, trade items and build your own lobby. | Next.js, Express, MongoDB |
